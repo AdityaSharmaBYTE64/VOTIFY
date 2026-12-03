@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Section</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+
+        .faq-section {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .faq-section h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .faq {
+            border-bottom: 1px solid #eaeaea;
+            padding: 15px 0;
+        }
+
+        .faq:last-child {
+            border-bottom: none;
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            cursor: pointer;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .faq-question:hover {
+            color: #007bff;
+        }
+
+        .faq-answer {
+            display: none;
+            margin-top: 10px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .faq.active .faq-answer {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq">
+            <div class="faq-question">What is online voting? <span>&#9656;</span></div>
+            <div class="faq-answer">Online voting allows registered voters to cast their votes electronically over the internet.</div>
+        </div>
+
+        <div class="faq">
+            <div class="faq-question">How secure is online voting? <span>&#9656;</span></div>
+            <div class="faq-answer">Our system uses state-of-the-art encryption and security measures to ensure the integrity and confidentiality of your vote.</div>
+        </div>
+
+        <div class="faq">
+            <div class="faq-question">Can I vote more than once? <span>&#9656;</span></div>
+            <div class="faq-answer">No, each registered voter can vote only once. The system prevents duplicate votes.</div>
+        </div>
+
+        <div class="faq">
+            <div class="faq-question">What do I need to vote online? <span>&#9656;</span></div>
+            <div class="faq-answer">You will need a registered account, a secure internet connection, and your login credentials to access the voting system.</div>
+        </div>
+
+        <div class="faq">
+            <div class="faq-question">Can I change my vote after submitting it? <span>&#9656;</span></div>
+            <div class="faq-answer">No, once your vote is submitted, it is final. Make sure to review your choices before confirming your submission.</div>
+        </div>
+
+        <div class="faq">
+            <div class="faq-question">What devices can I use to vote? <span>&#9656;</span></div>
+            <div class="faq-answer">You can access the platform via computers, tablets, and smartphones with a stable internet connection.</div>
+        </div>
+
+        <div class="faq">
+            <div class="faq-question">What if I experience technical issues while voting? <span>&#9656;</span></div>
+            <div class="faq-answer">If you encounter any issues, try refreshing your browser or switching devices. If problems persist, contact our support team immediately.</div>
+        </div>
+
+        <div class="faq">
+            <div class="faq-question">Is my personal information safe? <span>&#9656;</span></div>
+            <div class="faq-answer">Yes, we adhere to strict privacy policies and comply with data protection laws to safeguard your information.</div>
+        </div>
+
+        <div class="faq">
+            <div class="faq-question">Who can I contact for support? <span>&#9656;</span></div>
+            <div class="faq-answer">You can reach our support team via email or the contact form on our website for any assistance.</div>
+        </div>
+    </div>
+
+    <script>
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faq = question.parentElement;
+                faq.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
